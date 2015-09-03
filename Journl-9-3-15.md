@@ -1,0 +1,2 @@
+Given what we have discussed about the steps of problem solving-what do you perdict are the expectations requarding the problem solving and writing programs in this class? Why?
+I expect they are high because for the most part we should be able to figure out most problems we incounter. And we can also talk to our peers to figure stuff out. AND TINKER!!!
